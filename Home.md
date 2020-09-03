@@ -14,3 +14,8 @@ Francielly Ortiz
 
 ***
 
+**Diagrama de Atividades**
+![](https://cdn.discordapp.com/attachments/726509771384946708/751186034926289046/CarPark_1.png)
+
+**Diagrama de Classes**
+![](https://cdn.discordapp.com/attachments/726509771384946708/751202100347797655/Diagrama_ER_DBMS_notacao_UML.png)
