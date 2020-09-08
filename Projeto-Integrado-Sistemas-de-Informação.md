@@ -20,4 +20,9 @@ Francielly Ortiz
 ***
 
 **Diagrama de Classes**
-![](https://cdn.discordapp.com/attachments/726509771384946708/751202100347797655/Diagrama_ER_DBMS_notacao_UML.png)
+![](https://cdn.discordapp.com/attachments/726509771384946708/752989757423747153/unknown.png)
+
+***
+
+**Diagrama de Estados**
+![](https://cdn.discordapp.com/attachments/726509771384946708/752989607850672198/unknown.png)
