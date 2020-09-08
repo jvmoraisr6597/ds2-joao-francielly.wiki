@@ -1,4 +1,4 @@
-**Locadora de Carros com sistema de parcerias com Estacionamentos.**
+# **Locadora de Carros com sistema de parcerias com Estacionamentos.**
 _O projeto busca modelar um sistema de negócio referente a uma locadora de veículos automotivos, com o diferencial de possuir parcerias com estacionamentos, possibilitando então, que os cliente que loquem veículos conosco, consigam estacionar de graça._
 
 ***
@@ -20,9 +20,11 @@ Francielly Ortiz
 ***
 
 **Diagrama de Classes**
+
 ![](https://cdn.discordapp.com/attachments/726509771384946708/752989757423747153/unknown.png)
 
 ***
 
 **Diagrama de Estados**
+
 ![](https://cdn.discordapp.com/attachments/726509771384946708/752989607850672198/unknown.png)
