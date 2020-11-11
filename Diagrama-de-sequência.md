@@ -1,5 +1,5 @@
 ## Realiza Locação
-![](https://cdn.discordapp.com/attachments/726509771384946708/771859412796440596/Diagrama_de_sequencia_basico.png)
+![](https://cdn.discordapp.com/attachments/726509771384946708/776182808750194748/unknown.png)
 
 ## Devolver Veículo
 ![](https://cdn.discordapp.com/attachments/726509771384946708/771869105229529138/Diagrama_de_sequencia_basico_2.png)
