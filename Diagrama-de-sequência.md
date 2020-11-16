@@ -1,8 +1,8 @@
 ## Realiza Locação
-![](https://cdn.discordapp.com/attachments/726509771384946708/776600888001167390/sequencia.png)
+![](https://cdn.discordapp.com/attachments/726509771384946708/777988938165780520/sequencia.PNG)
 
 ## Devolver Veículo
-![](https://cdn.discordapp.com/attachments/726509771384946708/771869105229529138/Diagrama_de_sequencia_basico_2.png)
+![](https://cdn.discordapp.com/attachments/726509771384946708/777988944624877618/sequencia_devolucao.png)
 
 ## Realizar Vistoria
-![](https://cdn.discordapp.com/attachments/749629475506880553/771869967053226004/Diagrama_de_sequencia_basico_3.png)
+![](https://cdn.discordapp.com/attachments/726509771384946708/777988949842853919/sequencia_vistoria.png)
